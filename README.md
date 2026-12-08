@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou a Paty!
 
-<!--
-**patyfc24/patyfc24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante autodidata de programação e estudo por conta própria com cursos online. Estou buscando uma oportunidade de estágio em desenvolvimento back-end.
 
-Here are some ideas to get you started:
+## Tecnologias em aprendizado
+- Python: fundamentos
+- HTML e CSS: básico
+- JavaScript: básico
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos de estudo
+- [Exercícios de Python (hashtag)](https://github.com/patyfc24/hashtag)
+- [Estudos de Python Santander](https://github.com/patyfc24/pynthon-santander)
+- [Projeto Android](https://github.com/patyfc24/Projeto-Android)
+- [Projeto Cordel](https://github.com/patyfc24/Projeto-cordel)
+- [Projeto Login](https://github.com/patyfc24/Projeto-login)
+- [Mini curso de HTML, CSS e JavaScript](https://github.com/patyfc24/HTML-CSS-JS)
+
+## Objetivo
+Continuar aprendendo e contribuir como estagiária em desenvolvimento back-end.
